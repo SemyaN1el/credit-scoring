@@ -1,0 +1,70 @@
+{
+  "random_state": 42,
+  "validation": {
+    "type": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "group_column": "Customer_ID"
+  },
+  "target": "Credit_Score",
+  "target_order": [
+    "Poor",
+    "Standard",
+    "Good"
+  ],
+  "primary_metric": "macro_f1",
+  "numeric_features": [
+    "Age",
+    "Annual_Income",
+    "Monthly_Inhand_Salary",
+    "Num_Bank_Accounts",
+    "Num_Credit_Card",
+    "Interest_Rate",
+    "Delay_from_due_date",
+    "Num_of_Delayed_Payment",
+    "Changed_Credit_Limit",
+    "Num_Credit_Inquiries",
+    "Outstanding_Debt",
+    "Credit_Utilization_Ratio",
+    "Total_EMI_per_month",
+    "Amount_invested_monthly",
+    "Monthly_Balance",
+    "Credit_History_Age_Months",
+    "Num_of_Loan_Clean"
+  ],
+  "categorical_features": [
+    "Occupation",
+    "Credit_Mix",
+    "Payment_of_Min_Amount",
+    "Payment_Behaviour"
+  ],
+  "binary_features": [
+    "Loan_Type_Auto",
+    "Loan_Type_Credit_Builder",
+    "Loan_Type_Debt_Consolidation",
+    "Loan_Type_Home_Equity",
+    "Loan_Type_Mortgage",
+    "Loan_Type_Payday",
+    "Loan_Type_Personal",
+    "Loan_Type_Student",
+    "Loan_Type_Not_Specified"
+  ],
+  "excluded_columns": [
+    "Credit_Score",
+    "Customer_ID",
+    "ID",
+    "Month"
+  ],
+  "preprocessing": {
+    "numeric_imputer": "median",
+    "scaler": "StandardScaler",
+    "categorical_imputer": "Unknown",
+    "encoder": "OneHotEncoder(handle_unknown=ignore)"
+  },
+  "model": {
+    "class": "LogisticRegression",
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "class_weight": null
+  },
+  "holdout_used": false
+}

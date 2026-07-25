@@ -1,0 +1,9 @@
+model,role,accuracy_mean,accuracy_std,balanced_accuracy_mean,balanced_accuracy_std,macro_f1_mean,macro_f1_std,Poor_recall_mean,Poor_recall_std,Poor_to_Good_rate_mean,Poor_to_Good_rate_std
+logistic,baseline_reference,0.6474,0.0095,0.6135,0.0106,0.6176,0.0131,0.5267,0.0143,0.0694,0.0144
+decision_tree_depth_6,interpretable_nonlinear,0.6912,0.0087,0.6654,0.0156,0.6648,0.0138,0.6419,0.0238,0.0585,0.0148
+random_forest,strongest_single_balanced,0.6982,0.0131,0.6842,0.0113,0.6775,0.0150,0.6557,0.0206,0.0729,0.0161
+catboost,boosting_candidate,0.6993,0.0109,0.6792,0.0121,0.6766,0.0142,0.6524,0.0223,0.0657,0.0132
+ordinal_catboost,risk_oriented_ordinal,0.6985,0.0101,0.6737,0.0109,0.6742,0.0129,0.6506,0.0187,0.0607,0.0102
+soft_voting_tree_rf,risk_performance_compromise,0.7004,0.0103,0.6792,0.0112,0.6772,0.0131,0.6476,0.0240,0.0610,0.0166
+soft_voting_tree_rf_catboost,selected_cv_candidate,0.7018,0.0103,0.6818,0.0103,0.6791,0.0130,0.6483,0.0205,0.0643,0.0147
+soft_voting_tree_rf_ordinal,alternative_voting,0.7017,0.0103,0.6808,0.0104,0.6787,0.0129,0.6485,0.0190,0.0642,0.0140

@@ -1,0 +1,58 @@
+# Raw and generated data
+data/raw/
+data/interim/*
+!data/interim/split_manifest.csv
+
+# Large model artifacts
+artifacts/*
+!artifacts/snapshot_v1/
+artifacts/snapshot_v1/*
+!artifacts/snapshot_v1/metadata.json
+
+# Generated predictions
+reports/predictions/
+
+# Internal project notes
+docs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Model/tool caches
+catboost_info/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+output/

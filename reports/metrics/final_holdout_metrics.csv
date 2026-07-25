@@ -1,0 +1,2 @@
+model,split,rows,customers,accuracy,balanced_accuracy,macro_f1,Poor_recall,Poor_to_Good_rate
+soft_voting_tree_rf_catboost,final_holdout,20000,2500,0.69865,0.6772375425,0.6745389661,0.6174196873,0.0633911699

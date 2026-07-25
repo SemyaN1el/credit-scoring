@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "credit-scoring"
+version = "0.1.0"
+description = "Credit score classification with group-aware validation and snapshot inference."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "catboost==1.2.8",
+    "joblib==1.5.1",
+    "matplotlib==3.10.1",
+    "numpy==2.3.5",
+    "pandas==2.2.3",
+    "pyarrow==22.0.0",
+    "scikit-learn==1.7.1",
+]
+
+[project.scripts]
+credit-scoring = "credit_scoring.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "ipykernel>=6.29,<7",
+    "pytest==9.0.3",
+    "ruff>=0.12,<1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
